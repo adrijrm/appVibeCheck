@@ -1,0 +1,1 @@
+-keep class com.vibecheck.app.data.model.** { *; }
